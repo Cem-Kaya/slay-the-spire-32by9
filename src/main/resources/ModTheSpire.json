@@ -1,0 +1,12 @@
+{
+  "modid": "cem_32by9_compatibility",
+  "name": "32 by 9 Compatibility Mod",
+  "author_list": [
+    "Cem"
+  ],
+  "description": "Adds 32:9 compatibility to Slay the Spire without editing base game files. It bypasses the vanilla >21:9 clamp, preserves the game's normal ultrawide scaling path, labels 32:9 resolutions in the display UI, and hides combat foreground occluders on wider-than-vanilla aspect ratios so they do not cover the battlefield.",
+  "credits": "Author: Cem. Requires ModTheSpire. No base game files are modified.",
+  "version": "0.2.0",
+  "sts_version": "2022-12-18",
+  "mts_version": "3.6.3"
+}
